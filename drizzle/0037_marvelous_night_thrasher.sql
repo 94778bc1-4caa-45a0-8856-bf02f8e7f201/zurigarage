@@ -1,0 +1,1 @@
+ALTER TABLE `appointments` ADD `language` varchar(5) DEFAULT 'de' NOT NULL;

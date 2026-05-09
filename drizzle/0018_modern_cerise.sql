@@ -1,0 +1,1 @@
+ALTER TABLE `appointments` ADD `emailReminderSent` boolean DEFAULT false NOT NULL;

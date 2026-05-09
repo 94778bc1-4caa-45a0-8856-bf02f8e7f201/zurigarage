@@ -1,0 +1,2 @@
+ALTER TABLE `invitations` MODIFY COLUMN `assignedRole` enum('mitarbeiter','werkstatt','werkstattchef','hr','buchhalter','manager','admin','geschaeftsfuehrer') NOT NULL;--> statement-breakpoint
+ALTER TABLE `users` MODIFY COLUMN `role` enum('user','mitarbeiter','werkstatt','werkstattchef','hr','buchhalter','manager','admin','geschaeftsfuehrer') NOT NULL DEFAULT 'user';

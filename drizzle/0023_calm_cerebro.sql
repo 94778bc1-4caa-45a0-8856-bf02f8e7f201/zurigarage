@@ -1,0 +1,1 @@
+ALTER TABLE `inca_push_log` ADD `httpStatus` int DEFAULT 0 NOT NULL;

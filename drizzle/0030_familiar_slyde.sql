@@ -1,0 +1,1 @@
+ALTER TABLE `invitations` MODIFY COLUMN `assignedRole` enum('mitarbeiter','werkstatt','werkstattchef','hr','buchhalter','admin','geschaeftsfuehrer') NOT NULL;

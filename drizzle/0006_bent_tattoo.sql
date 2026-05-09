@@ -1,0 +1,21 @@
+CREATE TABLE `tire_storage` (
+	`id` int AUTO_INCREMENT NOT NULL,
+	`customerName` varchar(255) NOT NULL,
+	`customerPhone` varchar(50) NOT NULL,
+	`customerEmail` varchar(320),
+	`licensePlate` varchar(20) NOT NULL,
+	`storageType` enum('reifen','raeder') NOT NULL,
+	`tireBrand` varchar(255),
+	`tireSize` varchar(50),
+	`rimType` varchar(50),
+	`season` enum('sommer','winter','ganzjahr'),
+	`quantity` int NOT NULL DEFAULT 4,
+	`storageLocation` varchar(100),
+	`conditionNotes` text,
+	`storageStart` timestamp NOT NULL DEFAULT (now()),
+	`storageEnd` timestamp,
+	`isActive` boolean NOT NULL DEFAULT true,
+	`createdAt` timestamp NOT NULL DEFAULT (now()),
+	`updatedAt` timestamp NOT NULL DEFAULT (now()) ON UPDATE CURRENT_TIMESTAMP,
+	CONSTRAINT `tire_storage_id` PRIMARY KEY(`id`)
+);

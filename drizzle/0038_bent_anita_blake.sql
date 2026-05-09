@@ -1,0 +1,22 @@
+CREATE TABLE `vehicle_type_certs` (
+	`id` int AUTO_INCREMENT NOT NULL,
+	`typenscheinNr` varchar(50) NOT NULL,
+	`marke` varchar(100) NOT NULL,
+	`modell` varchar(200) NOT NULL,
+	`ausfuehrung` varchar(300) NOT NULL DEFAULT '',
+	`baujahr` int,
+	`baujahrBis` int,
+	`motortyp` varchar(200) NOT NULL DEFAULT '',
+	`motorcode` varchar(50) NOT NULL DEFAULT '',
+	`treibstoff` enum('benzin','diesel','hybrid','elektro','gas') NOT NULL DEFAULT 'benzin',
+	`leistungKw` int,
+	`leistungPs` int,
+	`hubraum` int,
+	`karosserieform` varchar(100) NOT NULL DEFAULT '',
+	`tueren` int,
+	`antrieb` varchar(50) NOT NULL DEFAULT '',
+	`getriebe` varchar(50) NOT NULL DEFAULT '',
+	`createdAt` timestamp NOT NULL DEFAULT (now()),
+	`updatedAt` timestamp NOT NULL DEFAULT (now()) ON UPDATE CURRENT_TIMESTAMP,
+	CONSTRAINT `vehicle_type_certs_id` PRIMARY KEY(`id`)
+);
